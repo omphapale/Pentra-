@@ -107,7 +107,7 @@ const Header = ({
           className="flex items-center gap-2 rounded-lg p-1.5 transition hover:bg-gray-50"
         >
           <div className="flex h-9 w-9 items-center justify-center rounded-full bg-indigo-100 text-sm font-semibold text-indigo-700">
-            OP
+            H
           </div>
 
           <div className="hidden text-left md:block">
