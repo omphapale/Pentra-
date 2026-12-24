@@ -132,7 +132,7 @@ const Sidebar = ({
       <div className="border-t border-white/10 p-4">
         <div className="mb-3 flex items-center gap-3 rounded-lg bg-white/5 p-3">
           <div className="flex h-9 w-9 items-center justify-center rounded-full bg-indigo-500/20 text-sm font-semibold text-indigo-300">
-            OP
+            H
           </div>
 
           <div className="min-w-0">
